@@ -7,8 +7,6 @@
 
 A szoftver moduláris felépítésű, szétválasztva az algoritmikus logikát (C++ osztályok) és a ROS 2 kommunikációs réteget.
 
-
-
 ## 1. Core Logika: `MazeSolver` Osztály
 Ez a C++ osztály (`src/maze_solver.cpp`) tartalmazza a "tiszta" logikát. Független a ROS-tól, így könnyen tesztelhető vagy átültethető más rendszerekbe.
 * **Adatszerkezet:** A térképet egy 2D `std::vector` tárolja (int értékekkel: 0=út, 100=fal).
