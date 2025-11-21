@@ -1,4 +1,4 @@
-```markdown
+# Algoritmusok
 
 ## 1. Labirintus Generálás: Recursive Backtracker
 A projekt a "Recursive Backtracker" algoritmus iteratív, verem (Stack) alapú implementációját használja.
