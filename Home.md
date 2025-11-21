@@ -17,7 +17,7 @@ A bal oldali menüben (vagy az alábbi linkeken) érheti el a részletes leírá
 2.  **Rendszer Architektúra** - A szoftver belső felépítése, osztályok és ROS node-ok kapcsolata.
 3.  **Algoritmusok** - A labirintus-generálás és útvonalkeresés matematikai háttere.
 4.  **Használat és Paraméterek** - Részletes útmutató a futtatáshoz, Launch fájlok és konfiguráció.
-5.  **Hibaelhárítás** - Gyakori hibák (SSH, Build, ROS verziók) és megoldásaik.
+5.  **Hibaelhárítás** - Gyakori hibák és megoldásaik.
 
 ## Licenc
 Ez a projekt nyílt forráskódú, oktatási célokra szabadon felhasználható.
