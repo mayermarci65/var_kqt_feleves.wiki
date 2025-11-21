@@ -8,6 +8,7 @@ A csomag futtatása `launch` fájlok segítségével a legegyszerűbb, amelyek a
 Demonstrációs célokra, útvonaltervezéssel.
 ```bash
 ros2 launch var_kqt_feleves pathfinder_basic.launch.py
+```
 
 ### 2. Nagy mód (100x100)
 Csak generálás, nagy térképeken.
