@@ -1,7 +1,3 @@
----
-
-### 4. Oldal: Algoritmusok (`Algorithms.md`)
-
 ```markdown
 # Algoritmusok Leírása
 
