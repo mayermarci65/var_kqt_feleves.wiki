@@ -40,7 +40,7 @@ ros2 service call /trigger_pathfinding std_srvs/srv/Trigger {}
 
 ### RViz2 Beállítása
 Ha manuálisan indítja az RViz-t, az alábbi beállítások szükségesek a helyes megjelenítéshez:
-- Fixed Frame: map
-- Add Topic:
--- /map_grid vagy /map_grid_100 (OccupancyGrid)
--- /visualization_markers (MarkerArray)
+   * Fixed Frame: map
+   * Add Topic:
+      * /map_grid vagy /map_grid_100 (OccupancyGrid)
+      * /visualization_markers (MarkerArray)
