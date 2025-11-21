@@ -1,7 +1,3 @@
----
-
-### 3. Oldal: Rendszer Architektúra (`Architecture.md`)
-
 ```markdown
 # Rendszer Architektúra
 
