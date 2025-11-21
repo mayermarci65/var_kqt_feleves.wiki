@@ -1,5 +1,4 @@
 ```markdown
-# Rendszer Architektúra
 
 A szoftver moduláris felépítésű, szétválasztva az algoritmikus logikát (C++ osztályok) és a ROS 2 kommunikációs réteget.
 
